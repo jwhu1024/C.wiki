@@ -8,3 +8,4 @@
 * [Using goto for error handling in C](http://eli.thegreenplace.net/2009/04/27/using-goto-for-error-handling-in-c)
 * [memmgr - a fixed-pool memory allocator](http://eli.thegreenplace.net/2008/10/17/memmgr-a-fixed-pool-memory-allocator)
 * [Reading C type declarations](http://eli.thegreenplace.net/2008/07/18/reading-c-type-declarations)
+* [用macro的技巧](http://twmht.github.io/blog/posts/cc/macro.html)
