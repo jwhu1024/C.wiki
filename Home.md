@@ -1,0 +1,10 @@
+# C
+* [Handling out-of-memory conditions in C](http://eli.thegreenplace.net/2009/10/30/handling-out-of-memory-conditions-in-c)
+* [Pointers to arrays in C](http://eli.thegreenplace.net/2010/01/11/pointers-to-arrays-in-c)
+* [Pointers vs. arrays in C, part 2(D)](http://eli.thegreenplace.net/2010/04/06/pointers-vs-arrays-in-c-part-2d)
+* [void* and casts, in C and C++](http://eli.thegreenplace.net/2009/11/16/void-and-casts-in-c-and-c)
+* [pthreads as a case study of good API design](http://eli.thegreenplace.net/2010/04/05/pthreads-as-a-case-study-of-good-api-design)
+* [Are pointers and arrays equivalent in C?](http://eli.thegreenplace.net/2009/10/21/are-pointers-and-arrays-equivalent-in-c)
+* [Using goto for error handling in C](http://eli.thegreenplace.net/2009/04/27/using-goto-for-error-handling-in-c)
+* [memmgr - a fixed-pool memory allocator](http://eli.thegreenplace.net/2008/10/17/memmgr-a-fixed-pool-memory-allocator)
+* [Reading C type declarations](http://eli.thegreenplace.net/2008/07/18/reading-c-type-declarations)
